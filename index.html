@@ -134,6 +134,14 @@ dialog:has(.comparison){width:min(720px,100%)}.cmpLabel{color:var(--grey);margin
 .spoolSources summary,.spoolSources a{color:var(--green);font-weight:750;cursor:pointer}
 .spoolSources a{text-decoration:underline}.spoolSources ul{padding-left:18px;margin:10px 0}
 .pickCard .spoolSources{margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}
+.fxLink{margin-top:26px;padding:18px 22px;background:#e6eeef;color:var(--ink);border-radius:16px}
+.fxLink b{font-size:18px}.fxLink small{display:block;color:#385854;margin-top:3px}
+.fxLink:hover{background:#dce9e7}.fxLink svg{flex-shrink:0}
+.specDiagram{display:grid;place-items:center;gap:4px;width:100%;height:100%;align-content:center;color:#23464a}
+.photo .specDiagram svg{width:100%;height:auto;max-height:100%}.specDiagram b{display:none}
+:is(.card,.detailphoto) .specDiagram svg{width:min(94%,390px);max-height:65%}
+:is(.card,.detailphoto) .specDiagram b{display:block;font-size:clamp(12px,1vw,15px);font-weight:750}
+.detailphoto .specDiagram b{font-size:16px}
 
 .shop .storebar .feedbackLink{display:inline-flex;align-items:center;color:#e3fcac;font-weight:800;font-size:14px;cursor:pointer;min-height:40px;padding:0 2px;background:transparent;border:0}
 #reviewText{width:100%;padding:12px;border:1px solid #c7d7cf;border-radius:12px;resize:vertical;font:inherit;font-size:16px;line-height:1.55}
@@ -238,4 +246,4 @@ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 </template>
-<script src="shop.js?v=b1608280dec6"></script></body></html>
+<script src="shop.js?v=b1608280dec6-fx1"></script></body></html>
